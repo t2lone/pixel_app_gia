@@ -1,0 +1,6 @@
+@'
+.vs/
+**/obj/
+*.user
+*.suo
+'@ | Set-Content -LiteralPath ".gitignore" -Encoding ascii
